@@ -1,7 +1,7 @@
 # Project Aegis-Bio: Quantum-Assisted Bio-Digital Immune System
 
 **Proof-of-Concept Prototype for Mozilla Foundation Fellowship, Emergent Ventures, & Biswas Family Foundation**  
-**Author:** Sydni Poteat | M.S. Candidate in Cybersecurity (Norwich University)
+**Author:** Sydni Poteat
 
 <img width="1536" height="1024" alt="aegis-architecture" src="https://github.com/user-attachments/assets/3ca2f788-28c2-4063-acf9-361b73d686a5" />
 
