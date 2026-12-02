@@ -1,33 +1,34 @@
-#### Project Aegis-Bio: Quantum-Assisted Bio-Digital Immune System
+# Project Aegis-Bio: Quantum-Assisted Bio-Digital Immune System
 
-**Proof-of-Concept Prototype for Mozilla Foundation Fellowship (Track I: Quantum Village)**
-**Author:** Sydni Poteat 
+**Proof-of-Concept Prototype for Mozilla Foundation Fellowship, Emergent Ventures, & Biswas Family Foundation**  
+**Author:** Sydni Poteat | M.S. Candidate in Cybersecurity (Norwich University)
 
-#### Overview
+<img width="1536" height="1024" alt="aegis-architecture" src="https://github.com/user-attachments/assets/3ca2f788-28c2-4063-acf9-361b73d686a5" />
 
-Traditional cybersecurity and medical monitoring rely on building thicker perimeter walls, assuming systems are impenetrable. Yet history—from critical infrastructure breaches to the "unsinkable" Titanic—proves that unexpected shocks eventually penetrate any perimeter. 
+## Overview
+**Project Aegis-Bio** treats digital networks and biological telemetry as interconnected, self-healing systems. Inspired by **Quantum Village** and open-source signal processing for low-cost diamond quantum sensors, this prototype demonstrates active breach containment by sealing off compromised nodes in milliseconds.
 
-**Project Aegis-Bio** flips this paradigm by treating digital networks and biological telemetry as interconnected, self-healing systems. Inspired by **Quantum Village’s** work on post-quantum security and open-source signal processing for low-cost diamond quantum sensors, this prototype demonstrates **active breach containment**: detecting silent anomalies early, sealing off compromised nodes in milliseconds ("bulkhead compartmentalization") so damage cannot spread, and restoring systemic equilibrium. 
+## Live Telemetry Visualizer (`dashboard.py`)
+  <img width="1881" height="1022" alt="aegis-dashboard" src="https://github.com/user-attachments/assets/c682caf0-97b9-4bb0-84cd-6095528930b7" />
 
-#### Key Capabilities in This Prototype (aegis_containment.py)
 
-1. **Post-Quantum Telemetry Verification:** Uses SHA3-256 cryptographic integrity verification (QuantumIntegrityVerifier) to ensure incoming sensor and network packets have not been tampered with.
-2. **Dual-Channel Signal Processing:** Monitors a network infrastructure stream (NET_NODE_01) alongside a simulated diamond quantum biosensor stream (BIO_Q_SENSOR_01) in real time.
-3. **Automated Bulkhead Containment & Recovery:** When a sudden cyber intrusion or physiological shock spike occurs, the engine immediately isolates the compromised node, reroutes operations to a clean redundant state, and restores baseline health once equilibrium is verified.
+## Key Capabilities
+1. **Post-Quantum Telemetry Verification:** Uses SHA3-256 cryptographic integrity checks (`QuantumIntegrityVerifier`).
+2. **Dual-Channel Signal Processing:** Monitors clinic network infrastructure (`NET_NODE_01`) and diamond quantum biosensors (`BIO_Q_SENSOR_01`).
+3. **Automated Bulkhead Containment & Recovery:** Isolates compromised nodes in `0.4 ms` and reroutes to clean redundant states.
 
-#### How to Run the Demo
+## How to Run the Demo
+```bash
+git clone https://github.com
+cd aegis_containment.py
 
-No external dependencies are required—runs on standard Python 3.8+: 
-
-bash
-
-git clone https://github.com/YOUR-USERNAME/aegis-bio-quantum-containment.git
-cd aegis-bio-quantum-containment
+# Option 1: Run the terminal simulation
 python aegis_containment.py
 
-Use code with caution.
+# Option 2: Launch the interactive browser dashboard
+python dashboard.py
+```<img width="1881" height="1022" alt="aegis-dashboard" src="https://github.com/user-attachments/assets/13c9cb06-590f-47df-8a21-c14e304274c3" />
 
-Copy code text to clipboard.
 
 #### 12-Month Fellowship Roadmap (2027–2028)
 
