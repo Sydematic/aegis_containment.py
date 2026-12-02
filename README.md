@@ -36,13 +36,12 @@ python aegis_containment.py
 python dashboard.py
 ```
 
-## 12-Month Roadmap (2027 to 2028)
+## 12-Month Roadmap
+Quarters are counted from the project start date.
 
 * **Q1:** Replace the hash-only check with authenticated, post-quantum-ready cryptography (ML-KEM / ML-DSA via liboqs) and expand signal processing filters with Quantum Village mentors.
 * **Q2:** Build real-time anomaly detection models using open diamond quantum sensor, physiological, and network datasets.
 * **Q3:** Release an interactive web dashboard and reproducible testbed for small organizations and independent researchers.
-* **Q4:** Publish open-source curriculum modules, security audit checklists, and a v1.0 release in early 2028.
-
-## License
+* **Q4:** Publish open-source curriculum modules, security audit checklists, and a v1.0 release at the end of the 12 months.
 
 Released under the **MIT License** to support open-source digital commons and accessible community resilience.
